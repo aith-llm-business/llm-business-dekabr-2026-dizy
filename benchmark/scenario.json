@@ -1,0 +1,23 @@
+{
+  "currency": "USD",
+  "posts_per_week": 2,
+  "weeks_per_year": 52,
+  "edits_per_post": 0.5,
+  "api_fixed_month_usd": 0,
+  "server": {
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "purchase_usd": 8899.99,
+    "life_months": 36,
+    "space_month_usd": 20,
+    "maintenance_month_usd": 30,
+    "hours_month": 720,
+    "usd_kwh": 0.1341,
+    "idle_kw": 0.08,
+    "busy_kw": 0.70,
+    "prefill_tps": 6000,
+    "decode_tps": 200,
+    "overhead_s_call": 0.2,
+    "utilization": 0.7,
+    "peak_factor": 3
+  }
+}

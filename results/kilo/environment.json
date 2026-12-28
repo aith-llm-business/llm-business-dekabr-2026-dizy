@@ -1,0 +1,42 @@
+{
+  "provider": "Kilo Gateway",
+  "url": "https://ai-gateway.kilo.ai/api/v1/chat/completions",
+  "tier": "anonymous / free",
+  "started_utc": "2026-12-28T07:26:03.835+00:00",
+  "python": "3.11.4",
+  "requests": "2.32.5",
+  "models": [
+    "nvidia/nemotron-3.5-lightning:free",
+    "upstage/solar-mini-4-5-free",
+    "liquid/lfm-3-1.7b:free"
+  ],
+  "cases": [
+    "T01",
+    "T02",
+    "T03",
+    "T04",
+    "T05",
+    "T06",
+    "T07",
+    "T08",
+    "T09",
+    "T10",
+    "T13",
+    "T14",
+    "T15",
+    "T16",
+    "T17",
+    "T18",
+    "T19",
+    "T20"
+  ],
+  "interval_s": 12,
+  "max_attempts": 2,
+  "connect_read_timeout_s": [
+    12,
+    75
+  ],
+  "protocol_sha256": "b838ceaf9b8968485d2a3315379d0c15cfc518ffd016e50cbcc6ee6cbe6a36af",
+  "dataset_sha256": "ddaec59d9e0500d0125d0b177e4ff14f4eefd921238ddb2ac9964c33a9996e50",
+  "prices_sha256": "cc848c02cf1bdd335666647f9ec19e837a75da8a0f1705eeb4f7f1ae7397d68b"
+}
