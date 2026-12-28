@@ -1,0 +1,53 @@
+[
+  {
+    "id": "gpt-oss-120b",
+    "created": 1754956800,
+    "object": "model",
+    "owned_by": "OpenAI",
+    "pricing": {
+      "currency_unit": "USD",
+      "completion": "0.00000047",
+      "image": "0",
+      "prompt": "0.00000009",
+      "request": "0",
+      "input_cache_reads": "0",
+      "input_cache_writes": "0"
+    },
+    "context_length": 131072,
+    "max_completion_tokens": 131072
+  },
+  {
+    "id": "gpt-oss-20b",
+    "created": 1754956800,
+    "object": "model",
+    "owned_by": "OpenAI",
+    "pricing": {
+      "currency_unit": "USD",
+      "completion": "0.00000018",
+      "image": "0",
+      "prompt": "0.00000005",
+      "request": "0",
+      "input_cache_reads": "0",
+      "input_cache_writes": "0"
+    },
+    "context_length": 131072,
+    "max_completion_tokens": 65536
+  },
+  {
+    "id": "Mistral-Small-3.2-24B-Instruct-2506",
+    "created": 1751241600,
+    "object": "model",
+    "owned_by": "mistralai",
+    "pricing": {
+      "currency_unit": "USD",
+      "completion": "0.00000031",
+      "image": "0",
+      "prompt": "0.0000001",
+      "request": "0",
+      "input_cache_reads": "0",
+      "input_cache_writes": "0"
+    },
+    "context_length": 131072,
+    "max_completion_tokens": 131072
+  }
+]

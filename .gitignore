@@ -13,6 +13,10 @@ venv/
 .mypy_cache/
 .ruff_cache/
 
+# Отдельные каталоги повторных проверок из инструкции чекпоинта 3
+/results/recheck/
+/results/repeat/
+
 # Node.js
 node_modules/
 

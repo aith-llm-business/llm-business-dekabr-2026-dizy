@@ -1,0 +1,42 @@
+{
+  "provider": "OVHcloud AI Endpoints",
+  "url": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1/chat/completions",
+  "tier": "anonymous",
+  "started_utc": "2026-12-28T07:20:47.809+00:00",
+  "python": "3.11.4",
+  "requests": "2.32.5",
+  "models": [
+    "gpt-oss-20b",
+    "gpt-oss-120b",
+    "Mistral-Small-3.2-24B-Instruct-2506"
+  ],
+  "cases": [
+    "T01",
+    "T02",
+    "T03",
+    "T04",
+    "T05",
+    "T06",
+    "T07",
+    "T08",
+    "T09",
+    "T10",
+    "T13",
+    "T14",
+    "T15",
+    "T16",
+    "T17",
+    "T18",
+    "T19",
+    "T20"
+  ],
+  "interval_s": 32,
+  "max_attempts": 2,
+  "connect_read_timeout_s": [
+    12,
+    75
+  ],
+  "protocol_sha256": "816916471ff6a4f6a8188dc19acdf895decf7f0259a9ba4642dc95d0a0f28aff",
+  "dataset_sha256": "ddaec59d9e0500d0125d0b177e4ff14f4eefd921238ddb2ac9964c33a9996e50",
+  "prices_sha256": "078a3905a096ada4203c8ba024d1c839588cfbd370f1de62e6d3c0b3160994bf"
+}

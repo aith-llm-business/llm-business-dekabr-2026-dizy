@@ -1,0 +1,258 @@
+{
+  "scenario": {
+    "currency": "USD",
+    "posts_per_week": 2,
+    "weeks_per_year": 52,
+    "edits_per_post": 0.5,
+    "api_fixed_month_usd": 0,
+    "server": {
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "purchase_usd": 8899.99,
+      "life_months": 36,
+      "space_month_usd": 20,
+      "maintenance_month_usd": 30,
+      "hours_month": 720,
+      "usd_kwh": 0.1341,
+      "idle_kw": 0.08,
+      "busy_kw": 0.7,
+      "prefill_tps": 6000,
+      "decode_tps": 200,
+      "overhead_s_call": 0.2,
+      "utilization": 0.7,
+      "peak_factor": 3
+    }
+  },
+  "monthly_solved": 13.0,
+  "api": {
+    "nvidia/nemotron-3.5-lightning:free": {
+      "runs": 18,
+      "solved": 8,
+      "calls": 18,
+      "quantiles": {
+        "elapsed_s": {
+          "n": 18,
+          "p50": 2.5010565,
+          "p90": 4.7961819,
+          "p95": 7.1639843
+        },
+        "input_tokens": {
+          "n": 18,
+          "p50": 971.5,
+          "p90": 1014.0,
+          "p95": 1014.6
+        },
+        "output_tokens": {
+          "n": 18,
+          "p50": 88.0,
+          "p90": 184.3,
+          "p95": 201.4
+        },
+        "total_tokens": {
+          "n": 18,
+          "p50": 1065.5,
+          "p90": 1166.6,
+          "p95": 1190.8
+        }
+      },
+      "max_s": 16.698351,
+      "status": {
+        "solved": 8,
+        "need_draft": 4,
+        "format": 1,
+        "heading": 1,
+        "not_shorter": 1,
+        "edit_missed": 1,
+        "need_question": 2
+      },
+      "http": {
+        "200": 18
+      },
+      "finish": {
+        "stop": 18
+      },
+      "missing_usage": 0,
+      "incomplete_usage_cases": [],
+      "known_input": 17703,
+      "known_output": 1811,
+      "known_read": 0,
+      "known_write": 0,
+      "max_input": 1018,
+      "max_output": 215,
+      "max_context": 1201,
+      "charged_usd": 0.0,
+      "external_usd": 0.0,
+      "actual_unit_usd": 0.0,
+      "free_month_if_available_usd": 0.0,
+      "known_tariff_usd": 0.00135194,
+      "variable_unit_usd": 0.0001689925,
+      "uncached_unit_usd": 0.0001689925,
+      "fixed_month_usd": 0,
+      "budget_usd": 0.0021969025,
+      "full_unit_usd": 0.0001689925
+    },
+    "upstage/solar-mini-4-5-free": {
+      "runs": 18,
+      "solved": 8,
+      "calls": 18,
+      "quantiles": {
+        "elapsed_s": {
+          "n": 18,
+          "p50": 5.1387465,
+          "p90": 11.2039062,
+          "p95": 13.96298355
+        },
+        "input_tokens": {
+          "n": 18,
+          "p50": 1162.5,
+          "p90": 1227.4,
+          "p95": 1331.15
+        },
+        "output_tokens": {
+          "n": 18,
+          "p50": 107.0,
+          "p90": 200.4,
+          "p95": 229.35
+        },
+        "total_tokens": {
+          "n": 18,
+          "p50": 1274.0,
+          "p90": 1387.0,
+          "p95": 1458.8
+        }
+      },
+      "max_s": 17.075885,
+      "status": {
+        "solved": 8,
+        "incomplete": 2,
+        "need_draft": 2,
+        "off_topic": 1,
+        "format": 1,
+        "not_shorter": 1,
+        "edit_missed": 1,
+        "need_question": 2
+      },
+      "http": {
+        "200": 18
+      },
+      "finish": {
+        "stop": 16,
+        "error": 2
+      },
+      "missing_usage": 0,
+      "incomplete_usage_cases": [],
+      "known_input": 21021,
+      "known_output": 2220,
+      "known_read": 3072,
+      "known_write": 0,
+      "max_input": 1332,
+      "max_output": 322,
+      "max_context": 1469,
+      "charged_usd": 0.0,
+      "external_usd": 0.0,
+      "actual_unit_usd": 0.0,
+      "free_month_if_available_usd": 0.0,
+      "known_tariff_usd": 0.000814086,
+      "variable_unit_usd": 0.00010176075,
+      "uncached_unit_usd": 0.00011212875,
+      "fixed_month_usd": 0,
+      "budget_usd": 0.00132288975,
+      "full_unit_usd": 0.00010176075
+    },
+    "liquid/lfm-3-1.7b:free": {
+      "runs": 18,
+      "solved": 2,
+      "calls": 19,
+      "quantiles": {
+        "elapsed_s": {
+          "n": 18,
+          "p50": 11.1331625,
+          "p90": 18.8093643,
+          "p95": 24.53234315
+        },
+        "input_tokens": {
+          "n": 17,
+          "p50": 1032.0,
+          "p90": 1075.8,
+          "p95": 1077.4
+        },
+        "output_tokens": {
+          "n": 17,
+          "p50": 2048.0,
+          "p90": 2048.0,
+          "p95": 2048.0
+        },
+        "total_tokens": {
+          "n": 17,
+          "p50": 3078.0,
+          "p90": 3117.8,
+          "p95": 3125.4
+        }
+      },
+      "max_s": 31.461527,
+      "status": {
+        "incomplete": 16,
+        "solved": 2
+      },
+      "http": {
+        "200": 18,
+        "429": 1
+      },
+      "finish": {
+        "length": 16,
+        "stop": 2,
+        "absent": 1
+      },
+      "missing_usage": 1,
+      "incomplete_usage_cases": [
+        "T16"
+      ],
+      "known_input": 18821,
+      "known_output": 35978,
+      "known_read": 6144,
+      "known_write": 0,
+      "max_input": 1079,
+      "max_output": 2048,
+      "max_context": 3127,
+      "charged_usd": 0.0,
+      "external_usd": 0.0,
+      "actual_unit_usd": 0.0,
+      "free_month_if_available_usd": 0.0,
+      "known_tariff_usd": 0.00833264,
+      "variable_unit_usd": 0.00416632,
+      "uncached_unit_usd": 0.00435064,
+      "fixed_month_usd": 0,
+      "budget_usd": 0.05416216,
+      "full_unit_usd": 0.00416632
+    }
+  },
+  "server": {
+    "calls_per_solved": 2.25,
+    "seconds_set": 15.6055,
+    "seconds_per_solved": 1.9506875,
+    "capacity": 310044,
+    "depreciation_usd": 247.22194444444443,
+    "idle_usd": 7.72416,
+    "fixed_month_usd": 304.9461044444444,
+    "variable_unit_usd": 4.505112781249999e-05,
+    "budget_usd": 304.946690109106,
+    "full_unit_usd": 23.45743770070046,
+    "at_capacity_usd": 318.91393631594315,
+    "comparison": {
+      "nvidia/nemotron-3.5-lightning:free": {
+        "equal_at_tasks": 2460406.069920851,
+        "first_cheaper_within_capacity": null,
+        "api_at_capacity_usd": 52.39511067
+      },
+      "upstage/solar-mini-4-5-free": {
+        "equal_at_tasks": 5377325.622734636,
+        "first_cheaper_within_capacity": null,
+        "api_at_capacity_usd": 31.550309973
+      },
+      "liquid/lfm-3-1.7b:free": {
+        "equal_at_tasks": 73993.25642216209,
+        "first_cheaper_within_capacity": 73994,
+        "api_at_capacity_usd": 1291.74251808
+      }
+    }
+  }
+}
